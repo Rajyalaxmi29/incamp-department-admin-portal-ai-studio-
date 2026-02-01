@@ -1,0 +1,8 @@
+{
+  "name": "inCamp Department Admin Portal(AI Studio)",
+  "description": "A professional campus innovation platform for department administrators to manage and submit problem statements to the institution.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
